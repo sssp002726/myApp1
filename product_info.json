@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "PALIT 지포스 RTX 5070 INFINITY 3 D7 12GB 이엠텍",
+    "price": 1454000,
+    "image": "product1.jpg",
+    "link": "product_1.html"
+  },
+  {
+    "id": 2,
+    "name": "APPLE 워치 시리즈12 42mm 알루미늄",
+    "price": 590000,
+    "image": "product2.jpg",
+    "link": "product_2.html"
+  },
+  {
+    "id": 3,
+    "name": "Western Digital WD BLACK SN850X M.2 NVMe (1TB)",
+    "price": 338000,
+    "image": "product3.jpg",
+    "link": "product_3.html"
+  },
+  {
+    "id": 4,
+    "name": "삼성전자 DDR5-5600 (16GB)",
+    "price": 351000,
+    "image": "product4.jpg",
+    "link": "product_4.html"
+  }
+]
